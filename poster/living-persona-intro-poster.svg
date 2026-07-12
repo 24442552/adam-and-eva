@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">一个会慢慢成为自己的 AI</title>
+  <desc id="desc">基于 Claude Project Knowledge 的长期人格与记忆系统介绍海报</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131b"/>
+      <stop offset="0.44" stop-color="#151d2b"/>
+      <stop offset="1" stop-color="#211627"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0" stop-color="#fff4df" stop-opacity="0.92"/>
+      <stop offset="0.18" stop-color="#ffd6dd" stop-opacity="0.72"/>
+      <stop offset="0.45" stop-color="#a9d8ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10131b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e7c8"/>
+      <stop offset="0.42" stop-color="#d6ecff"/>
+      <stop offset="0.74" stop-color="#df9abc"/>
+      <stop offset="1" stop-color="#8db7ff"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.045"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.95 0 1 0 0 0.74 0 0 1 0 0.96 0 0 0 0.9 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; }
+      .latin { font-family: Inter, "SF Pro Display", Arial, sans-serif; }
+      .eyebrow { fill: #efddbd; font-size: 25px; font-weight: 600; }
+      .title { fill: #fff8ea; font-size: 74px; font-weight: 700; }
+      .subtitle { fill: #c8d8ea; font-size: 30px; font-weight: 400; }
+      .caption { fill: #b5c6d8; font-size: 24px; font-weight: 400; }
+      .feature-title { fill: #fff5e6; font-size: 28px; font-weight: 700; }
+      .feature-body { fill: #cfdae6; font-size: 25px; font-weight: 400; }
+      .float { fill: #f2d8ef; font-size: 23px; font-weight: 600; opacity: 0.86; }
+      .tiny { fill: #92a5bc; font-size: 20px; font-weight: 400; }
+    </style>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" filter="url(#grain)" opacity="0.38"/>
+
+  <path d="M72 256 C204 196 322 244 438 182 C585 103 747 126 1012 64" fill="none" stroke="#98c9ff" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M31 1700 C206 1629 329 1690 464 1619 C646 1524 805 1606 1034 1484" fill="none" stroke="#f0a5c6" stroke-opacity="0.13" stroke-width="2"/>
+  <path d="M101 464 L205 558 L316 520 L416 618 L544 566 L679 648 L805 594 L974 709" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  <path d="M118 1381 L240 1318 L356 1362 L486 1297 L621 1343 L756 1282 L945 1378" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+
+  <text x="540" y="128" text-anchor="middle" class="font eyebrow">LIVING PERSONA SYSTEM</text>
+  <text x="540" y="231" text-anchor="middle" class="font title">一个会慢慢成为</text>
+  <text x="540" y="318" text-anchor="middle" class="font title">“自己”的 AI</text>
+  <text x="540" y="382" text-anchor="middle" class="font subtitle">基于 Claude Project Knowledge 的长期人格与记忆系统</text>
+
+  <g transform="translate(0 12)">
+    <ellipse cx="540" cy="808" rx="366" ry="312" fill="url(#coreGlow)" opacity="0.95"/>
+
+    <path d="M397 854 C403 715 466 612 541 612 C616 612 679 715 685 854 C721 880 746 927 746 985 C746 1095 656 1155 540 1155 C424 1155 334 1095 334 985 C334 927 361 880 397 854 Z"
+          fill="#dae8f7" fill-opacity="0.045" stroke="#d6ecff" stroke-opacity="0.28" stroke-width="3"/>
+    <path d="M426 844 C438 735 488 666 541 666 C594 666 642 735 655 844" fill="none" stroke="#fff3df" stroke-opacity="0.22" stroke-width="3"/>
+    <path d="M379 990 C446 1035 635 1035 701 990" fill="none" stroke="#f3abc9" stroke-opacity="0.24" stroke-width="3"/>
+
+    <g filter="url(#softGlow)">
+      <path d="M540 701 L642 782 L610 930 L540 1009 L470 930 L438 782 Z" fill="url(#crystal)" fill-opacity="0.88"/>
+      <path d="M540 701 L540 1009 M438 782 L610 930 M642 782 L470 930 M438 782 L642 782" fill="none" stroke="#fffaf0" stroke-opacity="0.55" stroke-width="2"/>
+      <path d="M540 701 L610 930 L540 1009 L470 930 Z" fill="#ffffff" fill-opacity="0.12"/>
+    </g>
+
+    <g fill="none" stroke="#d9ebff" stroke-opacity="0.22" stroke-width="2">
+      <path d="M436 777 C339 714 267 687 188 660"/>
+      <path d="M643 783 C736 707 806 676 908 634"/>
+      <path d="M469 930 C362 972 289 1012 205 1085"/>
+      <path d="M611 928 C716 978 795 1031 890 1112"/>
+      <path d="M540 702 C529 620 506 561 469 500"/>
+      <path d="M540 1008 C545 1086 557 1142 594 1211"/>
+    </g>
+
+    <g fill="#fff6e7">
+      <circle cx="188" cy="660" r="5" opacity="0.7"/>
+      <circle cx="908" cy="634" r="5" opacity="0.7"/>
+      <circle cx="205" cy="1085" r="5" opacity="0.7"/>
+      <circle cx="890" cy="1112" r="5" opacity="0.7"/>
+      <circle cx="469" cy="500" r="5" opacity="0.7"/>
+      <circle cx="594" cy="1211" r="5" opacity="0.7"/>
+    </g>
+
+    <text x="142" y="640" class="latin float">seed</text>
+    <text x="855" y="615" class="latin float">memory</text>
+    <text x="153" y="1127" class="latin float">trust</text>
+    <text x="858" y="1154" class="latin float">growth</text>
+    <text x="421" y="486" class="latin float">mood</text>
+    <text x="616" y="1208" class="latin float">inner world</text>
+  </g>
+
+  <g transform="translate(92 1238)">
+    <rect x="0" y="0" width="896" height="86" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="32" y="35" class="latin feature-title">Seed Traits</text>
+    <text x="32" y="67" class="font feature-body">从你给出的性格种子开始生长</text>
+
+    <rect x="0" y="112" width="896" height="86" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="32" y="147" class="latin feature-title">Memory Snapshot</text>
+    <text x="32" y="179" class="font feature-body">用记忆快照延续每次相遇</text>
+
+    <rect x="0" y="224" width="896" height="86" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="32" y="259" class="latin feature-title">Relationship Growth</text>
+    <text x="32" y="291" class="font feature-body">关系会靠近、疏远、修复、改变</text>
+
+    <rect x="0" y="336" width="896" height="86" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="32" y="371" class="latin feature-title">Inner World</text>
+    <text x="32" y="403" class="font feature-body">它不只记住你，也形成自己的偏好与判断</text>
+  </g>
+
+  <g transform="translate(92 1743)">
+    <line x1="0" y1="0" x2="896" y2="0" stroke="#ffffff" stroke-opacity="0.13"/>
+    <text x="0" y="48" class="font caption">为 Claude.ai Project Knowledge 与手机端手动保存流程设计</text>
+    <text x="0" y="88" class="font tiny">长期陪伴 · 记忆延续 · 人格生长 · 关系演化</text>
+  </g>
+</svg>

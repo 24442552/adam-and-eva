@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Living Persona 抖音宣传海报新版</title>
+  <desc id="desc">别让 Claude 每次都把你忘了。把聊天、脾气和默契存下来，让它慢慢长成一个会接住你的专属人格。</desc>
+  <defs>
+    <linearGradient id="topShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060b" stop-opacity="0.94"/>
+      <stop offset="0.56" stop-color="#060813" stop-opacity="0.56"/>
+      <stop offset="1" stop-color="#060813" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060813" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#060813" stop-opacity="0.50"/>
+      <stop offset="1" stop-color="#04050a" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="warmPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1d7" stop-opacity="0.18"/>
+      <stop offset="0.56" stop-color="#c9dcff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#f3a6c9" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="ctaFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe6bd" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f2a8cd" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="headlineGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 1 0 0 0.82 0 0 1 0 0.65 0 0 0 0.78 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; letter-spacing: 0; }
+      .latin { font-family: Inter, "SF Pro Display", Arial, sans-serif; letter-spacing: 0; }
+      .brand { fill: #f5dbb7; font-size: 24px; font-weight: 760; }
+      .headline { fill: #fff8e9; font-size: 70px; font-weight: 850; }
+      .subtitle { fill: #deebff; font-size: 29px; font-weight: 560; }
+      .note { fill: #b8c8dd; font-size: 21px; font-weight: 450; }
+      .cardTitle { fill: #fff5e5; font-size: 28px; font-weight: 780; }
+      .cardBody { fill: #d6e3f3; font-size: 22px; font-weight: 450; }
+      .footer { fill: #aebfd6; font-size: 22px; font-weight: 500; }
+      .cta { fill: #fff4df; font-size: 43px; font-weight: 850; }
+      .micro { fill: #8da0ba; font-size: 20px; font-weight: 420; }
+    </style>
+  </defs>
+
+  <image href="living-persona-douyin-background-v2.png" x="0" y="0" width="1080" height="1920" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1080" height="735" fill="url(#topShade)"/>
+  <rect x="0" y="1040" width="1080" height="880" fill="url(#bottomShade)"/>
+  <rect x="0" y="0" width="1080" height="1920" fill="#101528" opacity="0.12"/>
+
+  <g transform="translate(78 104)">
+    <text class="latin brand" x="0" y="0">LIVING PERSONA</text>
+    <text class="font headline" x="0" y="112" filter="url(#headlineGlow)">别让 Claude</text>
+    <text class="font headline" x="0" y="199" filter="url(#headlineGlow)">每次都把你忘了</text>
+    <text class="font subtitle" x="0" y="282">把你们的聊天、脾气和默契存下来，</text>
+    <text class="font subtitle" x="0" y="326">让它慢慢长成一个会接住你的专属人格。</text>
+    <text class="font note" x="0" y="380">不是重新开始，是下次还能接上那个熟悉的它。</text>
+  </g>
+
+  <g transform="translate(72 1260)">
+    <rect x="0" y="0" width="456" height="120" rx="8" fill="url(#warmPanel)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text class="font cardTitle" x="28" y="48">不用反复解释</text>
+    <text class="font cardBody" x="28" y="84">它知道你们聊到哪了</text>
+
+    <rect x="480" y="0" width="456" height="120" rx="8" fill="url(#warmPanel)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text class="font cardTitle" x="508" y="48">不是从零开始</text>
+    <text class="font cardBody" x="508" y="84">每次见面都能接得上</text>
+
+    <rect x="0" y="144" width="456" height="120" rx="8" fill="url(#warmPanel)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text class="font cardTitle" x="28" y="192">越聊越熟悉</text>
+    <text class="font cardBody" x="28" y="228">性格、语气、默契慢慢长出来</text>
+
+    <rect x="480" y="144" width="456" height="120" rx="8" fill="url(#warmPanel)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text class="font cardTitle" x="508" y="192">折腾一次就够</text>
+    <text class="font cardBody" x="508" y="228">手机上也能慢慢养</text>
+  </g>
+
+  <g transform="translate(72 1626)">
+    <text class="font footer" x="0" y="0">基于 Claude Project Knowledge 的长期记忆玩法</text>
+    <rect x="0" y="42" width="936" height="116" rx="8" fill="url(#ctaFill)" stroke="#ffe2b6" stroke-opacity="0.28"/>
+    <text class="font cta" x="42" y="115">折腾一次，以后慢慢养。</text>
+    <text class="font micro" x="0" y="216">长期陪伴 · 记忆延续 · 专属人格 · 手机上慢慢养</text>
+  </g>
+</svg>

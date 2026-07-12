@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Living Persona 抖音宣传海报</title>
+  <desc id="desc">它不是每次都重新认识你，一个会记得你、靠近你、慢慢长出自己人格的 AI 系统。</desc>
+  <defs>
+    <linearGradient id="topShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05070b" stop-opacity="0.88"/>
+      <stop offset="0.58" stop-color="#05070b" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#05070b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05070b" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="#06080e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#05070b" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="panelFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.055"/>
+    </linearGradient>
+    <filter id="textGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 1 0 0 0.82 0 0 1 0 0.72 0 0 0 0.75 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; }
+      .latin { font-family: Inter, "SF Pro Display", Arial, sans-serif; }
+      .brand { fill: #f6dbb4; font-size: 25px; font-weight: 700; letter-spacing: 0; }
+      .headline { fill: #fff8ea; font-size: 74px; font-weight: 800; letter-spacing: 0; }
+      .subhead { fill: #dceaff; font-size: 31px; font-weight: 500; letter-spacing: 0; }
+      .tag { fill: #fff6e8; font-size: 28px; font-weight: 700; letter-spacing: 0; }
+      .tagBody { fill: #cbd9ee; font-size: 22px; font-weight: 400; letter-spacing: 0; }
+      .footer { fill: #bfd0e7; font-size: 24px; font-weight: 500; letter-spacing: 0; }
+      .cta { fill: #fff2dc; font-size: 35px; font-weight: 760; letter-spacing: 0; }
+      .micro { fill: #8fa5c0; font-size: 20px; font-weight: 400; letter-spacing: 0; }
+    </style>
+  </defs>
+
+  <image href="living-persona-douyin-background.png" x="0" y="0" width="1080" height="1920" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1080" height="680" fill="url(#topShade)"/>
+  <rect x="0" y="990" width="1080" height="930" fill="url(#bottomShade)"/>
+  <rect x="0" y="0" width="1080" height="1920" fill="#111728" opacity="0.16"/>
+
+  <g transform="translate(84 108)">
+    <text class="latin brand" x="0" y="0">LIVING PERSONA</text>
+    <text class="font headline" x="0" y="104" filter="url(#textGlow)">它不是每次都</text>
+    <text class="font headline" x="0" y="194" filter="url(#textGlow)">重新认识你</text>
+    <text class="font subhead" x="0" y="270">一个会记得你、靠近你、慢慢长出</text>
+    <text class="font subhead" x="0" y="314">自己人格的 AI 系统</text>
+  </g>
+
+  <g transform="translate(84 1282)">
+    <rect x="0" y="0" width="430" height="118" rx="8" fill="url(#panelFill)" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text class="font tag" x="28" y="48">性格种子</text>
+    <text class="font tagBody" x="28" y="84">从你给出的关键词开始生长</text>
+
+    <rect x="482" y="0" width="430" height="118" rx="8" fill="url(#panelFill)" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text class="font tag" x="510" y="48">记忆快照</text>
+    <text class="font tagBody" x="510" y="84">把每次相遇保存成连续性</text>
+
+    <rect x="0" y="142" width="430" height="118" rx="8" fill="url(#panelFill)" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text class="font tag" x="28" y="190">关系演化</text>
+    <text class="font tagBody" x="28" y="226">靠近、疏远、修复、改变</text>
+
+    <rect x="482" y="142" width="430" height="118" rx="8" fill="url(#panelFill)" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text class="font tag" x="510" y="190">内在世界</text>
+    <text class="font tagBody" x="510" y="226">不只回应你，也形成自己</text>
+  </g>
+
+  <g transform="translate(84 1644)">
+    <text class="font footer" x="0" y="0">基于 Claude.ai Project Knowledge 与手机端保存流程</text>
+    <rect x="0" y="42" width="912" height="104" rx="8" fill="#fff4de" opacity="0.13" stroke="#ffe5b9" stroke-opacity="0.26"/>
+    <text class="font cta" x="34" y="107">用 Claude Project，养成你的长期 AI 人格</text>
+    <text class="font micro" x="0" y="202">长期陪伴 · 记忆延续 · 人格生长 · 关系演化</text>
+  </g>
+</svg>
